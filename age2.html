@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+    <head>
+         <meta name="viewport" content="width=device-width, initial-scale=1">
+        <style>
+             body {
+                margin: 0;
+                font-family: Arial, sans-serif;
+                background-color:rgb(221, 238, 245);
+            }
+            .head{
+                text-align: center;
+                margin: 0.5rem 0;
+                font-size: 2rem;
+            }
+            .center{
+                position: relative;
+                margin:auto;
+                border: solid black 2px;
+                width:90%;
+                text-align: center;
+                background-color:lightblue;
+            }
+            .link{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+                margin: 2rem 0;
+            }
+            a{
+                border:solid brown 2px;
+                padding:0.5rem;
+                background-color: brown;
+                color:white;
+                text-decoration: none;
+                border-radius:5px;
+                font-size: 1.2rem;
+                width:50%;
+                max-width:400px;
+            }
+            #btn{
+                background:rgb(240, 238, 238);
+                color:red;
+                font-weight: 900;
+                margin:3rem 3rem;
+            }
+             @media (min-width: 600px) {
+                .link {
+                    flex-direction: row;
+                    justify-content: center;
+                }
+                .link a {
+                    width: auto;
+                    max-width: none;
+                }
+            }
+            #text{
+                margin:5rem 5rem;
+                color:green;
+                font-weight: 900;
+            }
+            @media (max-width: 400px) {
+                .head2{
+                    font-size: 1rem;
+                }
+                .link a {
+                    font-size: 1rem;
+                    padding: 0.7rem 1rem;
+                }
+                #text{
+                    font-size:1rem;
+                }
+                .designed{
+                    font-size: 0.8rem;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <h1 class="head" >FINDING AGE</h1>
+    <div class ="center">
+        <h1 class = "head2" style="color:blue">ENTER YOUR DATE OF BIRTH TO FIND YOUR REAL AGE.</h1>
+        <input  id = "enter" type="number" placeholder="date of birth here"></input><br><br><br>
+        <button  id = "btn" onclick = "agee()" >CLICK HERE TO SEE YOUR REAL AGE</button>
+        <h1 id = "text">YOUR AGE IS-------------</h1>
+        <h1 class="designed"> <i>created and designed by Josphat Okello</i></h1>
+    </div>
+    <div class = "link">
+    <a class="one"  href ="grade2.html">NEXT PROJECT</a>
+    <a href ="index.html">GO TO MENU</a>
+    </div>
+    <script src = "age2.js"></script>
+    </body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>max to grade</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <style>
+            .title{
+                margin-bottom: 2rem;
+            }
+            .des{
+                font-size:1rem;
+                margin-top:7rem;
+            }
+            body {
+                margin: 0;
+                font-family: Arial, sans-serif;
+                background-color: rgb(253, 146, 146);
+            }
+           .gradebox {
+                border:solid black 2px;
+                margin:auto;
+                text-align: center;
+                background-color: rgb(245, 113, 113);
+                width:90%;
+                
+            }
+            .con{
+                text-align:center;
+                margin-bottom:3rem;
+                font-size:2rem;
+            }
+            input{
+                height:2rem ;
+                position:relative;
+                margin-right:1rem;
+            }
+           #graderesult {
+               border:solid black 2px;
+               padding:1rem 1rem 1rem 1rem;
+               font-size:2rem;
+               margin-left: 1rem;
+               color:blue;
+               font-weight:900;
+               background-color: yellow;
+            }
+            button{
+               position:relative;
+               height:4rem;
+               width:10rem;
+               border-radius:15px;
+               background-color:red;
+               margin-bottom: 2rem;
+            }
+            #comment{
+              position:relative;
+              font-style:italic ;
+              color:green;
+              font-size: 2rem;
+            }
+            a{
+              border:solid brown 2px;
+              padding:0.5rem;
+              background-color: brown;
+              color:white;
+              text-decoration: none;
+              border-radius:5px;
+              font-size: 1.2rem;
+              width:50%;
+              max-width:400px;
+            }
+            .last{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+                margin: 2rem 0;
+            }
+            @media (min-width: 600px) {
+                .last {
+                    flex-direction: row;
+                    justify-content: center;
+                }
+                .last a {
+                    width: auto;
+                    max-width: none;
+                }
+            }
+            @media (max-width: 500px) {
+                .con{
+                    font-size: 1rem;
+                }
+                .last a {
+                    font-size: 1rem;
+                    padding: 0.7rem 1rem;
+                }
+                .title{
+                    font-size:1rem;
+                }
+                #comment{
+                    font-size: 1rem;
+                    margin:3rem 3rem;
+                }
+                #graderesult {
+                    border:solid black 2px;
+                    padding:0.8rem 0.8rem 0.8rem 0.8rem;
+                    font-size:1rem;
+                    margin-left: 0.8rem;
+                    color:blue;
+                    font-weight:900;
+                    background-color: yellow;
+                }
+            }
+        </style>    
+    </head>
+    <body>
+        <h1 class= "con">GRADE CONVERTER</h1>
+        <div class= "gradebox">
+            <h1 class="title"> MAX TO GRADE CONVERTER</h1>
+            <br>
+            <input id = "collect" type="number" placeholder="Enter your max">
+            =       
+            <k id = "graderesult">  B+</k>
+            <p id = "comment">comment </p>
+            <button onclick = "grade_converter()">CONVERT</button>
+            <p class = "des"><b><i>Designed and created by Josphat Okelo</i></b></p>
+        </div>
+        <div class = "last">
+         <a class="two"  href ="temperature2.html">NEXT PROJECT</a>
+         <a href ="index.html">GO TO MENU</a>
+        </div>
+        <script src="grade2.js"></script>
+    </body>
+</html>
